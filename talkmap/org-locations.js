@@ -1,5 +1,10 @@
 var addressPoints = [
   [
+    "Rating of Players by Laplace Approximation and Dynamic Modeling<br />ASA Symposium on Data Science and Statistics / Statistical Learning and Data Science (SLDS 2026); New York, NY, USA",
+    40.7127281,
+    -74.0060152
+  ],
+  [
     "Tutorial 1 on Relevant Topic in Your Field<br />UC-Berkeley Institute for Testing Science; Berkeley, CA, USA",
     37.8708393,
     -122.272863
@@ -10,13 +15,8 @@ var addressPoints = [
     -0.1277653
   ],
   [
-    "Conference Proceeding talk 3 on Relevant Topic in Your Field<br />Testing Institute of America 2014 Annual Conference; Los Angeles, CA, USA",
-    34.0536923,
-    -118.2427676
-  ],
-  [
-    "Talk 1 on Relevant Topic in Your Field<br />UC San Francisco, Department of Testing; San Francisco, CA, USA",
-    37.7879363,
-    -122.4075201
+    "Rating of Players by Laplace Approximation and Dynamic Modeling<br />The 9th International Conference on Econometrics and Statistics (EcoSta 2026); Kyoto, Japan",
+    35.0115754,
+    135.7681441
   ]
 ];
