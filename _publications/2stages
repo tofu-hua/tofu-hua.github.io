@@ -1,0 +1,15 @@
+---
+title: "A general Bayesian two-stage rating system for inferring teams and individuals from paired comparisons"
+collection: publications
+category: manuscripts
+permalink: /publication/2026-11-01-bayesian-two-stage-rating
+date: 2026-11-01
+venue: 'International Journal of Forecasting (Accepted)'
+paperurl: 'https://github.com/tofu-hua/doubles'
+citation: 'Hua, H.-F., & Weng, R. C.-H. (2026). A general Bayesian two-stage rating system for inferring teams and individuals from paired comparisons. <i>International Journal of Forecasting</i> (Accepted for publication).'
+---
+
+This paper proposes a general Bayesian two-stage rating framework to infer both team-level and individual-level skills from paired comparison data.
+
+**Links:**
+* [GitHub Repository (Code & Data)](https://github.com/tofu-hua/2ratings)
